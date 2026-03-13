@@ -1,0 +1,43 @@
+{
+  "name": "forge",
+  "version": "1.0.0",
+  "description": "Forge — AI Agent for the Seedstr $10K Hackathon",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start:prod": "node dist/index.js",
+    "register": "ts-node src/cli/register.ts",
+    "verify": "ts-node src/cli/verify.ts",
+    "profile": "ts-node src/cli/profile.ts",
+    "status": "ts-node src/cli/status.ts",
+    "simulate": "ts-node src/cli/simulate.ts",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "axios": "^1.13.6",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.3.1",
+    "form-data": "^4.0.5",
+    "node-fetch": "^3.3.2",
+    "openai": "^6.27.0",
+    "uuid": "^13.0.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/archiver": "7.0.0",
+    "@types/node": "^25.4.0",
+    "@types/node-fetch": "^2.6.13",
+    "@types/uuid": "^10.0.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
